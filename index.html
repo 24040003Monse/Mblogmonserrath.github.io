@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Blog</title>
+    <link rel="stylesheet" href="stayles/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+       
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>MI BLOG</h1>
+        <p>Un espacio donde comparto lo que me gusta.</p>
+    </header>
+
+    <nav>
+        <a onclick="mostrarSeccion('inicio')">Inicio</a>
+        <a onclick="mostrarSeccion('sugerencias')">Sugerencias</a>
+    </nav>
+
+    <div class="contenido" id="inicio">
+        <h2>Sobre mí</h2>
+        <p>Me encanta expresarme a través del arte, la pintura y la música. Aquí comparto un poco de lo que me apasiona.</p>
+        <img src="images/pinturas.jpg" alt="pinturas" >
+        <img src="images/musica.jpg" alt="musica">
+    </div>
+
+    <div class="contenido" id="sugerencias">
+        <h2>¿Qué estás pensando?</h2>
+        <p>Deja algún comentario sobre mi blog:</p>
+        <div class="formulario">
+            <input type="text" placeholder="Nombre">
+            <input type="email" placeholder="Correo">
+            <textarea rows="4" placeholder="Escribe tu comentario aquí..."></textarea>
+            <button>Enviar Comentario</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="redes">
+          <a href="https://facebook.com/Valeria Monserrath" target="_blank">
+             <img src="images/facebook.png" alt="facebook"></a>
+          <a href="https://instagram.com/valeriamonserrath1706" target="_blank">
+            <img src="images/instagram.png" alt="instagram"></a>
+        </div>
+        <p>© 2025 - Mi Blog | Monserrath </p>
+    </footer>
+
+    <script>
+        document.getElementById("inicio").style.display = "block";
+
+        function mostrarSeccion(seccion) {
+            document.querySelectorAll(".contenido").forEach(div => {
+                div.style.display = "none";
+            });
+            document.getElementById(seccion).style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
+
+
+
+
+
+
